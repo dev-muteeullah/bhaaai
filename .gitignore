@@ -1,0 +1,19 @@
+# Dataset
+data/
+
+# Generated files
+outputs/
+
+# Trained models
+models/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
